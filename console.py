@@ -8,6 +8,8 @@ import re
 import json
 
 
+import utils.transport
+import utils.session
 class HBNBCommand(cmd.Cmd):
 
     """The command interpreter class"""
